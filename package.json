@@ -1,0 +1,13 @@
+{
+  "name": "indexnow-submit",
+  "version": "1.0.0",
+  "description": "Submit your sitemap to Bing, Yandex and other IndexNow search engines. One script, no dependencies.",
+  "type": "module",
+  "bin": { "indexnow-submit": "index.mjs" },
+  "files": ["index.mjs"],
+  "engines": { "node": ">=18" },
+  "keywords": ["indexnow", "seo", "sitemap", "bing", "yandex", "search-engine", "cli"],
+  "author": "tenkaichi-chan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/tenkaichi-chan/indexnow-submit.git" }
+}
